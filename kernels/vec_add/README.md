@@ -11,7 +11,7 @@
 
 ![alt text](vec_add.png)
 
-The file is a first CUDA program that adds two vectors of five numbers on the GPU. The program shows the full round trip that every CUDA program needs:
+The file is a CUDA program that adds two vectors of five numbers on the GPU. The program shows the full round trip that every CUDA program needs:
 
 1. The `vec_add` function reserves memory on the GPU with `cudaMalloc`.
 2. The function copies the two input vectors from the CPU to the GPU with `cudaMemcpy`.
